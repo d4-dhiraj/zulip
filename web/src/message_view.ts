@@ -1634,6 +1634,7 @@ export function narrow_by_topic(
     const search_terms: NarrowTerm[] = [
         {operator: "channel", operand: original.stream_id.toString()},
         {operator: "topic", operand: original.topic},
+        {operator: "with", operand: String(target_id)},
     ];
     show(search_terms, {then_select_id: target_id, ...opts});
 }
